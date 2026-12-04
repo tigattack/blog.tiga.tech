@@ -134,13 +134,13 @@ Firstly, we must generate the launch command to ensure you provide Veeam with th
 Run the following command:
 
 ```powershell
-"$((Get-Command -Name 'powershell.exe' -ErrorAction Stop).Path) -NoProfile -ExecutionPolicy Bypass -File 'C:\VeeamScripts\VeeamNotify\Bootstrap.ps1'"
+"$((Get-Command -Name 'powershell.exe' -ErrorAction Stop).Path) -NoProfile -ExecutionPolicy Bypass -File `"C:\VeeamScripts\VeeamNotify\Bootstrap.ps1`""
 ```
 
 This should return something like this:
 
 ```powershell
-C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'C:\VeeamScripts\VeeamNotify\Bootstrap.ps1'
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\VeeamScripts\VeeamNotify\Bootstrap.ps1"
 ```
 
 Copy that output, then repeat the following steps for each job that you want to be notified about:
